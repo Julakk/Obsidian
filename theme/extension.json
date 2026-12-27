@@ -1,0 +1,48 @@
+{
+  "id": "obsidian",
+  "type": "theme",
+  "name": "Obsidian",
+  "version": "1.0.0",
+  "description": "Tema hitam kaca dengan aksen ungu untuk Ahmad Hosting.",
+  "author": "Ahmad Store",
+  "icon": "server",
+  "requires": {
+    "panel": "^2.0.0-dev"
+  },
+  "theme": {
+    "extends": "classic",
+    "stylesheet": "dist/theme.css",
+    "schemes": [
+      "dark"
+    ],
+    "settings": {
+      "logo": {
+        "type": "image",
+        "label": "Logo",
+        "token": "--brand-logo"
+      },
+      "menu": {
+        "type": "select",
+        "label": "Posisi menu",
+        "options": {
+          "side": "Samping",
+          "top": "Atas"
+        },
+        "default": "side",
+        "attribute": "data-sub-navigation"
+      },
+      "aksen": {
+        "type": "color",
+        "label": "Warna aksen",
+        "default": "#8b5cf6",
+        "token": "--ob-aksen"
+      },
+      "kilau": {
+        "type": "color",
+        "label": "Warna kilau",
+        "default": "#22d3ee",
+        "token": "--ob-kilau"
+      }
+    }
+  }
+}

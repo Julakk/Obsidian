@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Obsidian\Fitur;
 
+use Obsidian\Fitur\Actions\MoveToTrash;
+use Pterodactyl\Contracts\Files\DeletesFiles;
 use Pterodactyl\Extensions\ExtensionProvider;
 use Pterodactyl\Services\Extensions\ExtensionSettingDefinition;
 use Pterodactyl\Services\Extensions\ExtensionSettingsDefinition;
@@ -14,6 +16,8 @@ class Provider extends ExtensionProvider
 
     public function boot(): void
     {
+        // Semua penghapusan file lewat panel dialihkan ke folder .trash.
+        $this->wrapAction(DeletesFiles::class, fn (DeletesFiles $inner): DeletesFiles => new MoveToTrash($inner));
         $this->registerServerApiRoutes($this->extensionPath('routes', 'server.php'));
         $this->registerSettings(new ExtensionSettingsDefinition($this->settings(), [
             ExtensionSettingDefinition::make('discord_url', 'discord_url', '', ['nullable', 'url:https', 'max:255'])

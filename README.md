@@ -14,7 +14,7 @@ Balik ke tema lama: `sh balik.sh`
 
 ## Fitur
 
-Masa aktif + tombol Perpanjang, Players SA-MP, Salin IP, SFTP, phpMyAdmin, dan Monitoring.
+Masa aktif + tombol Perpanjang, Players SA-MP, Salin IP, SFTP, phpMyAdmin, Monitoring, dan Trash (file yang dihapus lewat panel bisa dipulihkan selama 7 hari).
 
 Masa aktif dibaca dari deskripsi server, contoh: `EXPIRED 19 JANUARI 2027`. Link Discord diisi di halaman Admin panel.
 

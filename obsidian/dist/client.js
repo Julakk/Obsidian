@@ -3,6 +3,7 @@ import { Can, useCurrentUser } from '@pterodactyl/sdk';
 import { bacaMasaAktif, status, tautanDiscord, alamatSftp } from './masa.js';
 import { CSS_PLAYERS, JumlahPemain, HalamanPlayers } from './players.js';
 import { CSS_MONITORING, HalamanMonitoring } from './monitoring.js';
+import { CSS_TRASH, HalamanTrash } from './trash.js';
 
 const CSS = `
 .obf-kartu{border:1px solid var(--border,#23232c);background:var(--card,#0d0d11);border-radius:14px;padding:14px 16px;margin-bottom:12px}
@@ -51,7 +52,7 @@ export default {
         if (!document.getElementById('obf-css')) {
             const gaya = document.createElement('style');
             gaya.id = 'obf-css';
-            gaya.textContent = CSS + CSS_PLAYERS + CSS_MONITORING;
+            gaya.textContent = CSS + CSS_PLAYERS + CSS_MONITORING + CSS_TRASH;
             document.head.append(gaya);
         }
 
@@ -94,6 +95,7 @@ export default {
         }
 
         screens.register('monitoring', () => Promise.resolve({ default: HalamanMonitoring }));
+        screens.register('trash', () => Promise.resolve({ default: HalamanTrash }));
         screens.register('players', () => Promise.resolve({ default: HalamanPlayers }));
     },
 };

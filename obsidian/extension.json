@@ -2,8 +2,8 @@
   "id": "obsidian",
   "type": "theme",
   "name": "Obsidian",
-  "version": "2.0.0",
-  "description": "Tema hitam kaca plus masa aktif, Players SA-MP, tombol cepat, dan Monitoring.",
+  "version": "2.1.0",
+  "description": "Tema hitam kaca plus masa aktif, Players SA-MP, tombol cepat, Monitoring, dan Trash.",
   "author": "Ahmad Store",
   "icon": "server",
   "requires": {
@@ -74,6 +74,19 @@
           "label": "Players",
           "icon": "users",
           "order": 1
+        }
+      },
+      {
+        "id": "trash",
+        "area": "server",
+        "path": "trash",
+        "permission": [
+          "file.read"
+        ],
+        "nav": {
+          "label": "Trash",
+          "icon": "trash-2",
+          "order": 3
         }
       }
     ]

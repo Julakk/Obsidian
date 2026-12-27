@@ -1,5 +1,11 @@
 # Obsidian
 
+![Version](https://img.shields.io/github/v/release/Julakk/Obsidian?style=for-the-badge&color=8b5cf6)
+![License](https://img.shields.io/github/license/Julakk/Obsidian?style=for-the-badge&color=10b981)
+![Pterodactyl](https://img.shields.io/badge/Pterodactyl-2.0-blue?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/Julakk/Obsidian?style=for-the-badge&color=f59e0b)
+
+
 A black, glass-style theme for [Pterodactyl Panel](https://pterodactyl.io) 2.0 with built-in features for SA-MP game hosting. The theme and features ship as a single package.
 
 > The interface text added by Obsidian is in Indonesian.

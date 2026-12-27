@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.1 - 2026-12-27
+
+### Changed
+- The phpMyAdmin URL is empty by default. Set it in the settings to show the button.
+- Released under the MIT License.
+
 ## 2.1.0 - 2026-12-27
 
 ### Added

@@ -26,7 +26,7 @@ class Provider extends ExtensionProvider
                 ->normalizeUsing(fn (mixed $value): string => (string) ($value ?? ''))
                 ->frontend()
                 ->frontendType('string'),
-            ExtensionSettingDefinition::make('phpmyadmin_url', 'phpmyadmin_url', 'https://panel.ahmadhosting.my.id/phpmyadmin/', ['nullable', 'url:https', 'max:255'])
+            ExtensionSettingDefinition::make('phpmyadmin_url', 'phpmyadmin_url', '', ['nullable', 'url:https', 'max:255'])
                 ->label('Alamat phpMyAdmin')
                 ->help('Dipakai tombol di halaman Databases. Kosong = tombol disembunyikan.')
                 ->normalizeUsing(fn (mixed $value): string => (string) ($value ?? ''))

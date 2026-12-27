@@ -91,4 +91,4 @@ The panel server must be able to reach the game server over UDP. SA-MP does not 
 
 After editing, raise `version` in `obsidian/extension.json`, then run `sh build.sh` and `sh pasang.sh`.
 
-See [CHANGELOG.md](CHANGELOG.md) for the version history and [LICENSE.md](LICENSE.md) for terms of use.
+See [CHANGELOG.md](CHANGELOG.md) for the version history and [LICENSE.md](LICENSE.md) for the MIT license.

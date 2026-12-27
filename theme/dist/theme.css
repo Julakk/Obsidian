@@ -1,4 +1,4 @@
-/* Obsidian 1.0 */
+/* Obsidian 1.0.1 */
 :root {
   --radius: 1rem;
   --theme-color: #050507;
@@ -67,8 +67,7 @@ body {
 #logo a:not(:has(img)) { font-size: 0; }
 
 /* login */
-main > div:has(> h2 + form)::before { content: 'AHMAD HOSTING'; display: block; text-align: center; font-size: 1.7rem; font-weight: 800; letter-spacing: .16em; color: #fafafa; }
-main > div:has(> h2 + form) > h2 { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-foreground); }
+main > div:has(> h2 + form) > h2 { font-size: 1.7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #fafafa; }
 main > div > h2 + form > div {
   border: 1px solid rgb(255 255 255 / .1);
   border-radius: 1.25rem;

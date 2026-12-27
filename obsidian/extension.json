@@ -2,7 +2,7 @@
   "id": "obsidian",
   "type": "theme",
   "name": "Obsidian",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "description": "Tema hitam kaca plus masa aktif, Players SA-MP, tombol cepat, Monitoring, dan Trash.",
   "author": "Ahmad Store",
   "icon": "server",
@@ -16,6 +16,13 @@
       "dark"
     ],
     "settings": {
+      "nama": {
+        "type": "text",
+        "label": "Nama brand",
+        "default": "AHMAD HOSTING",
+        "token": "--ob-nama",
+        "maxLength": 40
+      },
       "logo": {
         "type": "image",
         "label": "Logo",

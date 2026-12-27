@@ -70,7 +70,7 @@ Months: Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Ok
 | Discord invite link | Target of the renew button. Must start with `https://` |
 | phpMyAdmin URL | Target of the phpMyAdmin button. Empty hides the button |
 | Warning days | The expiry colour turns yellow from this many days left (default 7) |
-| Logo, menu position, accent and glow colours | Theme appearance |
+| Brand name, logo, menu position, accent and glow colours | Theme appearance |
 
 ## Trash notes
 

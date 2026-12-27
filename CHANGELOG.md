@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.0 - 2026-12-27
+
+### Added
+- Brand name setting for the header and login page (default "AHMAD HOSTING").
+
 ## 2.1.1 - 2026-12-27
 
 ### Changed

@@ -63,7 +63,7 @@ body {
 /* logo */
 #logo a { display: flex; align-items: center; gap: .65rem; }
 #logo a img { height: 2.5rem; width: 2.5rem; object-fit: cover; flex: none; border-radius: .7rem; }
-#logo a::after { content: 'AHMAD HOSTING'; font-size: .95rem; font-weight: 800; letter-spacing: .18em; white-space: nowrap; color: #fafafa; }
+#logo a::after { content: var(--ob-nama, 'AHMAD HOSTING'); font-size: .95rem; font-weight: 800; letter-spacing: .18em; white-space: nowrap; color: #fafafa; }
 #logo a:not(:has(img)) { font-size: 0; }
 
 /* login */
@@ -131,7 +131,7 @@ a[data-nav-item=':activity'] { --ah-ikon: url("data:image/svg+xml,%3Csvg%20xmlns
 @media (prefers-reduced-motion: reduce) { [data-ui='list-row'][data-part='root'] { transition: none; } }
 
 /* 1.0.2: judul login, logo bulat, Address satu baris penuh */
-main > div:has(> h2 + form)::before { content: 'AHMAD HOSTING'; display: block; text-align: center; font-size: 1.7rem; font-weight: 800; letter-spacing: .16em; color: #fafafa; }
+main > div:has(> h2 + form)::before { content: var(--ob-nama, 'AHMAD HOSTING'); display: block; text-align: center; font-size: 1.7rem; font-weight: 800; letter-spacing: .16em; color: #fafafa; }
 main > div:has(> h2 + form) > h2 { font-size: .75rem; font-weight: 500; letter-spacing: .14em; color: var(--muted-foreground); }
 main > div > h2 + form img, img[alt='AHMAD HOSTING' i] { border-radius: 999px; box-shadow: 0 0 0 2px var(--ob-aksen, #8b5cf6), 0 0 20px color-mix(in oklab, var(--ob-aksen, #8b5cf6) 60%, transparent); }
 .grid.grid-cols-6 > [data-ui='stat'][data-part='root']:first-child { grid-column: 1 / -1; }

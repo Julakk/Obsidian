@@ -1,13 +1,13 @@
 #!/bin/sh
-# Pasang tema Obsidian beserta fiturnya, lalu aktifkan.
+# Pasang dan aktifkan Obsidian (tema dan fitur dalam satu paket).
 set -e
 PANEL="${PANEL:-/var/www/pterodactyl}"
 SINI="$(cd "$(dirname "$0")" && pwd)"
 [ -f "$PANEL/artisan" ] || { echo "Panel tidak ketemu di $PANEL"; exit 1; }
-V="$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$SINI/theme/extension.json")"
-F="$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$SINI/fitur/extension.json")"
+V="$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$SINI/obsidian/extension.json")"
 cd "$PANEL"
-php artisan p:extension:install "$SINI/releases/obsidian-fitur-$F.pteroext" --enable --replace
+# paket fitur lama sudah digabung ke Obsidian, jadi dibuang dulu (dilewati kalau tidak ada)
+php artisan p:extension:remove obsidian-fitur --no-interaction || true
 php artisan p:extension:install "$SINI/releases/obsidian-$V.pteroext" --enable --replace
 php artisan p:theme:activate obsidian
 php artisan view:clear

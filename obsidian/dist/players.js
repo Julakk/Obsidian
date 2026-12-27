@@ -31,8 +31,8 @@ function Pesan(teks) {
 
 function useQuerySamp(uuid, jeda) {
     return useQuery({
-        queryKey: ['obsidian-fitur', uuid],
-        queryFn: async () => (await http.get(`/api/client/servers/${uuid}/extensions/obsidian-fitur`)).data,
+        queryKey: ['obsidian', uuid],
+        queryFn: async () => (await http.get(`/api/client/servers/${uuid}/extensions/obsidian`)).data,
         enabled: Boolean(uuid),
         refetchInterval: jeda,
     });

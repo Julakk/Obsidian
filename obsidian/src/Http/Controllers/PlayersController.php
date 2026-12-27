@@ -18,7 +18,7 @@ class PlayersController
         $host = $allocation->ip === '0.0.0.0' ? $server->node->fqdn : $allocation->ip;
 
         $data = Cache::remember(
-            "obsidian-fitur:{$server->uuid}:{$host}:{$allocation->port}",
+            "obsidian:{$server->uuid}:{$host}:{$allocation->port}",
             10,
             fn (): array => (new SampQuery($host, (int) $allocation->port))->info(),
         );

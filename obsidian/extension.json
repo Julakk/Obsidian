@@ -2,8 +2,8 @@
   "id": "obsidian",
   "type": "theme",
   "name": "Obsidian",
-  "version": "1.0.2",
-  "description": "Tema hitam kaca dengan aksen ungu untuk Ahmad Hosting.",
+  "version": "2.0.0",
+  "description": "Tema hitam kaca plus masa aktif, Players SA-MP, tombol cepat, dan Monitoring.",
   "author": "Ahmad Store",
   "icon": "server",
   "requires": {
@@ -44,5 +44,38 @@
         "token": "--ob-kilau"
       }
     }
+  },
+  "provider": "Obsidian\\Fitur\\Provider",
+  "autoload": {
+    "Obsidian\\Fitur\\": "src/"
+  },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "screens": [
+      {
+        "id": "monitoring",
+        "area": "server",
+        "path": "monitoring",
+        "permission": [
+          "websocket.connect"
+        ],
+        "nav": {
+          "label": "Monitoring",
+          "icon": "activity",
+          "order": 0
+        }
+      },
+      {
+        "id": "players",
+        "area": "server",
+        "path": "players",
+        "nav": {
+          "label": "Players",
+          "icon": "users",
+          "order": 1
+        }
+      }
+    ]
   }
 }

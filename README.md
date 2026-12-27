@@ -12,7 +12,7 @@ sh pasang.sh
 
 Balik ke tema lama: `sh balik.sh`
 
-## Fitur (`fitur/`)
+## Fitur
 
 Masa aktif + tombol Perpanjang, Players SA-MP, Salin IP, SFTP, phpMyAdmin, dan Monitoring.
 
@@ -20,6 +20,6 @@ Masa aktif dibaca dari deskripsi server, contoh: `EXPIRED 19 JANUARI 2027`. Link
 
 ## Ubah tampilan
 
-Edit `theme/dist/theme.css`, naikkan `version` di `theme/extension.json`, jalankan `sh build.sh`, lalu `sh pasang.sh`.
+Edit `obsidian/dist/theme.css`, naikkan `version` di `obsidian/extension.json`, jalankan `sh build.sh`, lalu `sh pasang.sh`.
 
 Warna aksen, logo, dan posisi menu bisa diatur dari halaman Admin panel.

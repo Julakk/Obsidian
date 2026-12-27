@@ -12,6 +12,12 @@ sh pasang.sh
 
 Balik ke tema lama: `sh balik.sh`
 
+## Fitur (`fitur/`)
+
+Masa aktif + tombol Perpanjang, Players SA-MP, Salin IP, SFTP, phpMyAdmin, dan Monitoring.
+
+Masa aktif dibaca dari deskripsi server, contoh: `EXPIRED 19 JANUARI 2027`. Link Discord diisi di halaman Admin panel.
+
 ## Ubah tampilan
 
 Edit `theme/dist/theme.css`, naikkan `version` di `theme/extension.json`, jalankan `sh build.sh`, lalu `sh pasang.sh`.

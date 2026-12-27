@@ -1,0 +1,44 @@
+{
+  "id": "obsidian-fitur",
+  "name": "Obsidian Fitur",
+  "version": "1.0.0",
+  "description": "Masa aktif, Players SA-MP, tombol cepat, dan Monitoring.",
+  "author": "Ahmad Store",
+  "icon": "gem",
+  "requires": {
+    "panel": "^2.0.0-dev"
+  },
+  "provider": "Obsidian\\Fitur\\Provider",
+  "autoload": {
+    "Obsidian\\Fitur\\": "src/"
+  },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "screens": [
+      {
+        "id": "monitoring",
+        "area": "server",
+        "path": "monitoring",
+        "permission": [
+          "websocket.connect"
+        ],
+        "nav": {
+          "label": "Monitoring",
+          "icon": "activity",
+          "order": 0
+        }
+      },
+      {
+        "id": "players",
+        "area": "server",
+        "path": "players",
+        "nav": {
+          "label": "Players",
+          "icon": "users",
+          "order": 1
+        }
+      }
+    ]
+  }
+}

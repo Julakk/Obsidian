@@ -135,3 +135,7 @@ main > div:has(> h2 + form)::before { content: var(--ob-nama, 'AHMAD HOSTING'); 
 main > div:has(> h2 + form) > h2 { font-size: .75rem; font-weight: 500; letter-spacing: .14em; color: var(--muted-foreground); }
 main > div > h2 + form img, img[alt='AHMAD HOSTING' i] { border-radius: 999px; box-shadow: 0 0 0 2px var(--ob-aksen, #8b5cf6), 0 0 20px color-mix(in oklab, var(--ob-aksen, #8b5cf6) 60%, transparent); }
 .grid.grid-cols-6 > [data-ui='stat'][data-part='root']:first-child { grid-column: 1 / -1; }
+
+/* 2.2.1: logo login tetap bulat (panel memberi padding samping pada gambar di layar lebar) */
+main > div > h2 + form img[alt] { box-sizing: border-box; width: 8rem; height: 8rem; padding: 0; margin-inline: auto; object-fit: cover; }
+@media (min-width: 768px) { main > div > h2 + form img[alt] { margin-inline: 3rem; } }

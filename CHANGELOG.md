@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.1 - 2026-12-30
+
+### Fixed
+- Login logo stretched into an oval on wide screens.
+
 ## 2.2.0 - 2026-12-27
 
 ### Added
